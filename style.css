@@ -1,0 +1,16 @@
+:root {
+    --rosa-claro: rgb(252, 208, 215);
+    --rosa-escuro: rgb(212, 73, 96);
+    --cor-forte: rgb(87, 27, 27);
+
+    --cor-fundo:var(--cor-fundo);
+    --cor-texto:var(--rosa-claro);
+    --cor-destaque:var(--rosa-escuro);;
+
+
+}
+
+body{
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
