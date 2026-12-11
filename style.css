@@ -2,10 +2,15 @@
     --rosa-claro: rgb(252, 208, 215);
     --rosa-escuro: rgb(212, 73, 96);
     --cor-forte: rgb(87, 27, 27);
+    --rosa-palido: rgb(255, 240, 243);
 
     --cor-fundo:var(--rosa-claro);
     --cor-texto:var(--cor-forte);
     --cor-destaque:var(--rosa-escuro);
+    --cor-texto-destaque: var(--rosa-palido);
+    --cor-superficie: var(--rosa-palido);
+    --cor-texto-superficie: var(--cor-forte);
+    --cor-borda: var(--rosa-escuro);
 
 
 }
