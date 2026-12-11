@@ -3,9 +3,9 @@
     --rosa-escuro: rgb(212, 73, 96);
     --cor-forte: rgb(87, 27, 27);
 
-    --cor-fundo:var(--cor-fundo);
-    --cor-texto:var(--rosa-claro);
-    --cor-destaque:var(--rosa-escuro);;
+    --cor-fundo:var(--rosa-claro);
+    --cor-texto:var(--cor-forte);
+    --cor-destaque:var(--rosa-escuro);
 
 
 }
@@ -13,4 +13,16 @@
 body{
     background-color: var(--cor-fundo);
     color: var(--cor-texto);
+}
+
+h1 {
+    background-color: var(--cor-destaque);
+}
+
+.cartoes {
+    display: flex;
+}
+
+.cartao {
+    flex: 1 1 200px;
 }
