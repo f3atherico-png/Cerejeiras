@@ -53,3 +53,19 @@ h1 {
 
 }
 
+
+@media (max-width: 600px){
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .cartoes {
+        gap: 12px;
+    }
+    
+}
+
