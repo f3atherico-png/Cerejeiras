@@ -26,13 +26,26 @@ h1 {
 
 .cartoes {
     display: flex;
+    gap: 20px;
+    
     
 }
 
 .cartao {
+    background-color: var(--cor-superficie);
+    color: var(--cor-texto-superficie);
+    border: 2px solid var(--cor-borda);
+    border-radius: 10px;
+    flex: 1 1 200px;
+    padding: 16px;
     flex: 1 1 200px;
     gap: 20px;
     list-style: none;
     flex-wrap: wrap;
     
+}
+
+h1 {
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto-destaque);
 }
