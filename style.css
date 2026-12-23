@@ -20,6 +20,11 @@ body{
     color: var(--cor-texto);
 }
 
+body.escuro{
+    --cor-fundo: var(--cor-forte);
+    --cor-texto: var(--rosa-claro);
+}
+
 h1 {
     background-color: var(--cor-destaque);
     color: var(--cor-texto-destaque);
